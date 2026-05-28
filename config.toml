@@ -1,0 +1,4 @@
+[server]
+# increase max upload size in MB
+maxUploadSize = 512
+
